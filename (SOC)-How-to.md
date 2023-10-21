@@ -3,6 +3,7 @@
 2. Change db_lang.bytes 
   PC : (SwordofConvallaria root)\SocLauncher\SocLauncher\assets\db_lang.bytes
   Android : Android\data\com.xd.ssrpgtwtap\files\assets\db_lang.bytes
+3. Open Game and Play
 
 ## Android Only : Use MLPatch Lab
 1. Install MLPath Lab from
